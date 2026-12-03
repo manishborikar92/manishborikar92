@@ -131,7 +131,7 @@ class ManishBorikar:
 ### [Sutradhar](https://github.com/manishborikar92/Sutradhar)
 > _No description provided._
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Stars](https://img.shields.io/badge/stars-0-f59e0b?style=flat-square&logo=starship&logoColor=white) ![Forks](https://img.shields.io/badge/forks-0-6366f1?style=flat-square&logo=git&logoColor=white) ![Commits](https://img.shields.io/badge/commits-94-7C3AED?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Stars](https://img.shields.io/badge/stars-0-f59e0b?style=flat-square&logo=starship&logoColor=white) ![Forks](https://img.shields.io/badge/forks-0-6366f1?style=flat-square&logo=git&logoColor=white) ![Commits](https://img.shields.io/badge/commits-113-7C3AED?style=flat-square&logo=git&logoColor=white)
 
 [![View](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manishborikar92/Sutradhar)
 
